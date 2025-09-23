@@ -1,0 +1,15 @@
+1. JavaScript Basics Variables and Data Types: var, let, const, and data types (String, Number, Boolean, Object, Array, Null, Undefined) Operators: Arithmetic, Assignment, Comparison, Logical, and Conditional (ternary) Data Type Conversion: Implicit and explicit conversion 
+2. Control Flow Conditional Statements: if, else, else if, switch Loops: for, while, do...while Loop Control: break, continue 
+3. Functions Defining and calling functions Function expressions vs. function declarations Arrow functions Parameters and return values Scope: Local and global Closures Callback functions 
+4. Objects and Arrays Creating and manipulating objects: properties, methods Accessing and modifying object properties Array creation and manipulation: methods like push, pop, shift, unshift, splice, slice, forEach, map, filter, reduce Destructuring arrays and objects 
+5. DOM Manipulation Understanding the Document Object Model (DOM) Selecting elements: getElementById, getElementsByClassName, getElementsByTagName, querySelector, querySelectorAll Modifying elements: innerHTML, textContent, setAttribute, classList Creating and removing elements 
+Handling events: addEventListener, event properties, event delegation 
+6. Event Handling Understanding event flow: capturing vs. bubbling Common events: click, submit, keydown, keyup, mouseover, mouseout Event object and properties Custom events 
+7. Error Handling Using try, catch, finally Throwing errors with throw Error objects and custom error handling 
+8. Asynchronous JavaScript Callbacks: Understanding the callback pattern 
+Promises: Creating, resolving, and chaining promises 
+  Async/Await: Syntax and usage Handling asynchronous operations with fetch API 
+9. JavaScript Classes and Objects Introduction to ES6 classes Defining and using classes Constructor functions Inheritance and prototypes Static methods 
+10. JavaScript Modules Understanding modules Importing and exporting modules Using import and export statements Default vs. named exports 
+11. Browser Storage Local Storage: localStorage API Session Storage: sessionStorage API Cookies: Creating, reading, and deleting cookies 
+12. Regular Expressions Basic syntax and patterns Using RegExp objects Methods: test, exec, match, replace, search
